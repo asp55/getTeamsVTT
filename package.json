@@ -1,0 +1,22 @@
+{
+  "name": "getteamsvtt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./bin/cli.js",
+  "bin": {
+    "getTeamsVTT": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^8.4.1",
+    "cli-progress": "^3.12.0",
+    "cli-spinners": "^3.4.0",
+    "ws": "^8.20.0"
+  }
+}
